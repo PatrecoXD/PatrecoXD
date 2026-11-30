@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hakari-manga-banner.png" alt="Banner de Kinji Hakari em arte de mangá preto e branco" width="100%" />
+  <img src="./assets/hakari-triple-banner.webp" alt="Kinji Hakari em três poses, colagem mangá preto e branco" width="100%" />
 </p>
 
 <h1 align="center">GAMA <sub>// DEV MODE</sub></h1>
